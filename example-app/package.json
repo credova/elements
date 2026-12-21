@@ -12,8 +12,8 @@
   "dependencies": {
     "@headlessui/react": "^2.1.8",
     "@heroicons/react": "^2.1.5",
-    "@publicsquare/elements-js": "^2.0.1",
-    "@publicsquare/elements-react": "^2.0.1",
+    "@publicsquare/elements-js": "^2.1.0",
+    "@publicsquare/elements-react": "^2.1.0",
     "flatted": "^3.6.1",
     "minimatch": "^11.0.12",
     "next": "^16.5.2",
