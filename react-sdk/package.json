@@ -1,6 +1,6 @@
 {
   "name": "@publicsquare/elements-react",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "description": "PublicSquare React Elements",
   "main": "dist/index.js",
   "module": "dist/index.js",
@@ -29,7 +29,7 @@
     "typecheck": "bun check"
   },
   "dependencies": {
-    "@publicsquare/elements-js": "2.0.1",
+    "@publicsquare/elements-js": "2.1.0",
     "glob": "^15.0.3",
     "minimatch": "^11.0.12",
     "follow-redirects": "^1.16.2"
