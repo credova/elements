@@ -1,3 +1,22 @@
+## [2.1.1](https://github.com/credova/elements/compare/v2.1.0...v2.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **security:** update dependencies and clear high scan findings [sc-91778] ([#58](https://github.com/credova/elements/issues/58)) ([8ffd31a](https://github.com/credova/elements/commit/8ffd31ab49f1b2edde696e99cc22bdfde233a39e))
+
+# [2.1.0](https://github.com/credova/elements/compare/v2.0.1...v2.1.0) (2026-12-18)
+
+
+### Bug Fixes
+
+* **security:** bump Next.js to 16.5.2 [sc-91738] ([#59](https://github.com/credova/elements/issues/59)) ([f966734](https://github.com/credova/elements/commit/f966734dbfee3e6bd8d913c83050d20d955a6e3e))
+
+
+### Features
+
+* ship only SDK code in the packages and export types as types [sc-90330] ([#54](https://github.com/credova/elements/issues/54)) ([2cea6b5](https://github.com/credova/elements/commit/2cea6b5c28f307a78462e2e4c31e0d83023e566e))
+
 ## [2.0.1](https://github.com/credova/elements/compare/v2.0.0...v2.0.1) (2026-10-21)
 
 
