@@ -1,3 +1,10 @@
+## [2.1.1](https://github.com/credova/elements/compare/v2.1.0...v2.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **security:** update dependencies and clear high scan findings [sc-91778] ([#58](https://github.com/credova/elements/issues/58)) ([8ffd31a](https://github.com/credova/elements/commit/8ffd31ab49f1b2edde696e99cc22bdfde233a39e))
+
 # [2.1.0](https://github.com/credova/elements/compare/v2.0.1...v2.1.0) (2026-12-18)
 
 
